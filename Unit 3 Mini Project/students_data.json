@@ -1,0 +1,30 @@
+{
+    "2126UMLF1269": {
+        "identity": [
+            "2126UMLF1269",
+            "1207",
+            "2009 02 19"
+        ],
+        "name": "KUCHANPALLY MANVITHA REDDY",
+        "department": "AIML",
+        "contact": {
+            "address": "HYDERABAD",
+            "email": "e1@nomail.com"
+        },
+        "subjects": [
+            "Python",
+            "IDS",
+            "Maths"
+        ],
+        "marks": [
+            95,
+            89,
+            88
+        ],
+        "attendance": [
+            100,
+            98,
+            99
+        ]
+    }
+}
